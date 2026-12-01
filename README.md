@@ -1,6 +1,6 @@
 ## Tiago aqui :)
 
-- 🔭 Desenvolvimento web
+- 🔭 Game Developer
 - 🧠 Machine Learning
 - 📫 Meu email: rodrigues123tiago@gmail.com
 
